@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "include": [
+    "/",
+    "/index",
+    "/index.html",
+    "/case-studies",
+    "/case-studies/*",
+    "/page/2",
+    "/page/2/*",
+    "/feed.xml",
+    "/sitemap.xml"
+  ],
+  "exclude": []
+}
